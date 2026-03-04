@@ -1,0 +1,49 @@
+# ============================================
+# PROTEGER ARCHIVOS SENSIBLES
+# ============================================
+
+# Proteger .env
+<Files .env>
+    Deny from all
+</Files>
+
+# Proteger .htaccess
+<Files .htaccess>
+    Deny from all
+</Files>
+
+# Proteger archivos de configuración
+<FilesMatch "\.(env|json|lock)$">
+    Deny from all
+</FilesMatch>
+
+# ============================================
+# BLOQUEAR ACCESO A VENDOR
+# ============================================
+<Directory vendor>
+    Deny from all
+</Directory>
+
+# ============================================
+# REDIRECT 403/404 AL HOME
+# ============================================
+ErrorDocument 403 https://fiitapp.life/villa/index.php
+ErrorDocument 404 https://fiitapp.life/villa/index.php
+
+# ============================================
+# FORZAR HTTPS
+# ============================================
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteCond %{HTTPS} off
+    RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+</IfModule>
+
+# ============================================
+# HEADERS DE SEGURIDAD
+# ============================================
+<IfModule mod_headers.c>
+    Header set X-Content-Type-Options "nosniff"
+    Header set X-Frame-Options "DENY"
+    Header set X-XSS-Protection "1; mode=block"
+</IfModule>

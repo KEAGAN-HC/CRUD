@@ -1,0 +1,123 @@
+# ========================================
+# VARIABLES DE ENTORNO Y SECRETOS
+# ========================================
+.env
+.env.local
+.env.*.local
+.env*.php
+.env.backup
+
+# ========================================
+# ARCHIVOS DEL SISTEMA
+# ========================================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# ========================================
+# DEPENDENCIAS Y VENDOR
+# ========================================
+vendor/
+composer.lock
+node_modules/
+package-lock.json
+yarn.lock
+
+# ========================================
+# LOGS Y ARCHIVOS TEMPORALES
+# ========================================
+logs/
+tmp/
+temp/
+cache/
+*.log
+debug.log
+npm-debug.log*
+yarn-debug.log*
+
+# ========================================
+# ARCHIVOS DE COMPILACIÓN Y BUILD
+# ========================================
+dist/
+build/
+*.min.js
+*.min.css
+
+# ========================================
+# ARCHIVOS DE RESPALDO
+# ========================================
+*.backup
+*.bak
+*.tmp
+.backup/
+backups/
+*.zip
+*.tar.gz
+*.rar
+
+# ========================================
+# ARCHIVOS DE BASE DE DATOS
+# ========================================
+*.sqlite
+*.sqlite3
+*.db
+database.sql
+*.dump
+
+# ========================================
+# ARCHIVOS DE CONFIGURACIÓN PRIVADA
+# ========================================
+config.php
+settings.php
+credentials.json
+private/
+
+# ========================================
+# DIRECTORIOS DE USUARIO
+# ========================================
+uploads/
+user-files/
+private-data/
+
+# ========================================
+# ARCHIVOS DE TEST
+# ========================================
+.phpunit.result.cache
+coverage/
+test-results/
+
+# ========================================
+# IDE ESPECÍFICO
+# ========================================
+.editorconfig
+*.iml
+.gradle/
+.idea/settings.xml
+
+# ========================================
+# ARCHIVOS DE SISTEMA OPERATIVO
+# ========================================
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# ========================================
+# MISCELÁNEA
+# ========================================
+SCOPED_PHP_VERSION
+php_errors.log
+composer.phar
+.php-cs-fixer.cache
+.php_cs.cache
